@@ -37,9 +37,12 @@ export const INITIAL_LIVES = 3;
 // Score
 export const SCORE_PER_CROSS = 100;
 
-// Colors
-export const COLOR_BG = '#0a2a6e';        // deep river water
-export const COLOR_SAFE_ZONE = '#2d5a27'; // riverbank grass
-export const COLOR_LANE_DIVIDER = '#1a4fa8'; // subtle water ripple
-export const COLOR_FISH = '#ff8c00';
-export const COLOR_TEXT = '#00ff41';
+// Colors — Goldfizh.nl brand palette
+export const COLOR_BG = '#0a0028';        // deep dark purple (water)
+export const COLOR_SAFE_ZONE = '#1a0840'; // dark purple riverbank
+export const COLOR_LANE_DIVIDER = '#6331F4'; // brand purple
+export const COLOR_FISH = '#FF6D65';      // coral accent (goldfish)
+export const COLOR_TEXT = '#ffffff';      // white text
+
+export const COLOR_SHARK = '#3d1e96';     // dark brand purple
+export const COLOR_OCTOPUS = '#645CFF';   // lighter brand purple
