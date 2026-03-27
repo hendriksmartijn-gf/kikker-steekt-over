@@ -22,7 +22,6 @@ import {
   ROUND_SPLASH_DURATION,
   INITIAL_LIVES,
   SCORE_PER_CROSS,
-  CAR_COLORS,
 } from './constants';
 
 // --- Helpers ---
@@ -52,6 +51,7 @@ function makeLanes(round: number): Lane[] {
     const carY = laneY + (LANE_HEIGHT - CAR_HEIGHT) / 2;
     const spacing = CANVAS_WIDTH / CARS_PER_LANE;
 
+    const kind: 'shark' | 'octopus' = i % 2 === 0 ? 'shark' : 'octopus';
     const cars: Car[] = Array.from({ length: CARS_PER_LANE }, (_, j) => ({
       x: j * spacing + (direction === 1 ? 0 : spacing / 2),
       y: carY,
@@ -59,7 +59,8 @@ function makeLanes(round: number): Lane[] {
       height: CAR_HEIGHT,
       speed,
       direction,
-      color: CAR_COLORS[(i + j) % CAR_COLORS.length],
+      color: kind === 'shark' ? '#607d8b' : '#9c27b0',
+      kind,
     }));
 
     lanes.push({ y: laneY, direction, baseSpeed, cars });

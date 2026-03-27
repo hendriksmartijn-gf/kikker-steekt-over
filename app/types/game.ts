@@ -15,6 +15,7 @@ export interface Car {
   speed: number;
   direction: 1 | -1; // 1 = right, -1 = left
   color: string;
+  kind: 'shark' | 'octopus';
 }
 
 export interface Lane {

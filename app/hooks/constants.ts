@@ -23,7 +23,7 @@ export const CAR_HEIGHT = 54;
 export const CARS_PER_LANE = 3;
 
 // Speed constants
-export const BASE_SPEED = 2;
+export const BASE_SPEED = 1;
 export const SPEED_INCREMENT_PER_ROUND = 0.4;
 export const MAX_SPEED = 6;
 
@@ -38,10 +38,8 @@ export const INITIAL_LIVES = 3;
 export const SCORE_PER_CROSS = 100;
 
 // Colors
-export const COLOR_BG = '#1a1a2e';
-export const COLOR_SAFE_ZONE = '#0d3b0d';
-export const COLOR_LANE_DIVIDER = '#ffff00';
-export const COLOR_FROG = '#00ff41';
+export const COLOR_BG = '#0a2a6e';        // deep river water
+export const COLOR_SAFE_ZONE = '#2d5a27'; // riverbank grass
+export const COLOR_LANE_DIVIDER = '#1a4fa8'; // subtle water ripple
+export const COLOR_FISH = '#ff8c00';
 export const COLOR_TEXT = '#00ff41';
-
-export const CAR_COLORS = ['#ff3333', '#ffff00', '#00ffff', '#ff8800', '#ff44ff'];
